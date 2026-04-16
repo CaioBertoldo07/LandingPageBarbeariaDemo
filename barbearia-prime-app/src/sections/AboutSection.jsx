@@ -22,6 +22,7 @@ export function AboutSection() {
               alt="Interior sofisticado da Barbearia Prime"
               className={styles.img}
               loading="lazy"
+              decoding="async"
             />
             <div className={styles.imageBorder} aria-hidden="true" />
           </div>

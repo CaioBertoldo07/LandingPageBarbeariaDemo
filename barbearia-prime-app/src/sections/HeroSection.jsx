@@ -1,4 +1,3 @@
-import heroImg from '../assets/images/hero-Barbearia-Prime.png';
 import { PrimaryButton } from '../components/ui/PrimaryButton';
 import { SecondaryButton } from '../components/ui/SecondaryButton';
 import { getWhatsAppLink } from '../utils/whatsapp';
@@ -8,7 +7,14 @@ export function HeroSection() {
   return (
     <section id="inicio" className={styles.hero} aria-label="Apresentação">
       <div className={styles.bg}>
-        <img src={heroImg} alt="Ambiente sofisticado da Barbearia Prime" className={styles.bgImg} />
+        <img
+          src="/hero-Barbearia-Prime.png"
+          alt="Ambiente sofisticado da Barbearia Prime"
+          className={styles.bgImg}
+          fetchpriority="high"
+          decoding="async"
+          loading="eager"
+        />
         <div className={styles.overlay} />
         <div className={styles.overlayGradient} />
       </div>

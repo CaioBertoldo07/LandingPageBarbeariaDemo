@@ -10,6 +10,7 @@
 .bg {
   position: absolute;
   inset: 0;
+  background-color: #1a1410;
 }
 
 .bgImg {

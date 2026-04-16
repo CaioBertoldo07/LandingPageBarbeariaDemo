@@ -28,6 +28,7 @@ export function GallerySection() {
                 alt={img.alt}
                 className={styles.img}
                 loading="lazy"
+                decoding="async"
               />
               <div className={styles.overlay} aria-hidden="true" />
             </div>

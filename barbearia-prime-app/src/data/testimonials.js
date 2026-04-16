@@ -1,0 +1,42 @@
+export const testimonials = [
+  {
+    id: 1,
+    name: 'Rafael Monteiro',
+    role: 'Advogado',
+    text: 'Ambiente impecável, atendimento pontual e um dos melhores cortes que já fiz. Cada detalhe comunica cuidado e profissionalismo.',
+    rating: 5,
+    initials: 'RM',
+  },
+  {
+    id: 2,
+    name: 'Gabriel Nogueira',
+    role: 'Empresário',
+    text: 'A experiência é diferenciada do início ao fim. Dá para perceber o cuidado em cada etapa. Sai de lá me sentindo outro.',
+    rating: 5,
+    initials: 'GN',
+  },
+  {
+    id: 3,
+    name: 'Lucas Henrique',
+    role: 'Arquiteto',
+    text: 'Agendei pelo WhatsApp em poucos minutos e fui atendido no horário exato. O resultado do corte foi excelente, como sempre.',
+    rating: 5,
+    initials: 'LH',
+  },
+  {
+    id: 4,
+    name: 'André Castilho',
+    role: 'Médico',
+    text: 'Não troco por nada. O nível de atenção ao detalhe aqui não se encontra em qualquer lugar. É a única barbearia que frequento.',
+    rating: 5,
+    initials: 'AC',
+  },
+  {
+    id: 5,
+    name: 'Felipe Torres',
+    role: 'Engenheiro',
+    text: 'O Ritual Prime mudou completamente minha visão sobre cuidado masculino. Uma experiência premium de verdade, do começo ao fim.',
+    rating: 5,
+    initials: 'FT',
+  },
+];

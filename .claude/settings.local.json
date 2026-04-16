@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(mkdir -p C:/Users/UEA-EST/Documents/GitHub/LandingPageBarbeariaDemo/barbearia-prime-app/src/assets/images)",
+      "Bash(mkdir -p C:/Users/UEA-EST/Documents/GitHub/LandingPageBarbeariaDemo/barbearia-prime-app/src/components/ui)",
+      "Bash(mkdir -p C:/Users/UEA-EST/Documents/GitHub/LandingPageBarbeariaDemo/barbearia-prime-app/src/components/navigation)",
+      "Bash(mkdir -p C:/Users/UEA-EST/Documents/GitHub/LandingPageBarbeariaDemo/barbearia-prime-app/src/components/cards)",
+      "Bash(mkdir -p C:/Users/UEA-EST/Documents/GitHub/LandingPageBarbeariaDemo/barbearia-prime-app/src/components/common)",
+      "Bash(npm run *)",
+      "Bash(curl *)",
+      "Bash(grep -E \"\\\\.css$|App\\\\.\")"
+    ]
+  }
+}
